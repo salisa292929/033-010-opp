@@ -1,0 +1,72 @@
+/* ===== พื้นหลังป่า ===== */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+
+  background-image: url("forest.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(56, 93, 75, 0.25);
+  z-index: -1;
+}
+
+.card {
+  width: 360px;
+  padding: 30px;
+  border-radius: 20px;
+
+  background: rgba(202, 195, 195, 0.35);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #2f5d4e;
+}
+
+.card select,
+.card button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.card select {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.card button {
+  background: #4da97d;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  transform: scale(1.03);
+}
+
+.greeting {
+  margin-top: 15px;
+  color: #2f5d4e;
+  font-size: 14px;
+}
